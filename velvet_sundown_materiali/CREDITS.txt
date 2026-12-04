@@ -1,0 +1,193 @@
+THE VELVET SUNDOWN (2025) — Crediti dei materiali
+Catture eseguite il 1 dicembre 2026 con Playwright e Chromium headless, in
+PNG a 1920 × 1080. Le metriche correnti sono distinte dai dati del 2025.
+Il numero iniziale riprende la voce della richiesta; le lettere distinguono
+più file per la stessa voce. Il gruppo 15 raccoglie i quattro loghi.
+
+01_a_foto_promozionale_ritratto.jpg
+Origine: https://images-r2-1.thebrag.com/rs/uploads/2025/07/515310971_30483515561261912_2137412503160276436_n.jpg
+Contesto: https://au.rollingstone.com/music/music-news/ai-band-the-velvet-sundown-confirm-ai-79519/
+Autore: The Velvet Sundown, come accreditato da Rolling Stone Australia. Autore individuale non indicato.
+Licenza: nessuna licenza di riuso dichiarata. JPEG originale pubblicato dalla testata.
+
+01_b_foto_promozionale_palco.jpg
+Origine: https://petapixel.com/assets/uploads/2025/06/The-Velvet-Sundown.jpg
+Contesto: https://petapixel.com/2025/06/30/ai-images-of-fake-rock-band-help-propel-them-to-half-a-million-spotify-listeners/
+Autore: The Velvet Sundown, immagine del progetto ripresa da PetaPixel. Autore individuale non indicato.
+Licenza: nessuna licenza di riuso dichiarata. Immagine promozionale sintetica.
+
+01_c_foto_promozionale_abbey_road.jpg
+Origine: https://petapixel.com/assets/uploads/2025/06/The-Velvet-Sundown2.jpg
+Contesto: https://petapixel.com/2025/06/30/ai-images-of-fake-rock-band-help-propel-them-to-half-a-million-spotify-listeners/
+Autore: The Velvet Sundown, immagine del progetto ripresa da PetaPixel. Autore individuale non indicato.
+Licenza: nessuna licenza di riuso dichiarata. Immagine promozionale sintetica.
+
+01_d_foto_promozionale_hamburger.jpg
+Origine: https://petapixel.com/assets/uploads/2025/06/The-Velvet-Sundown3.jpg
+Contesto: https://petapixel.com/2025/06/30/ai-images-of-fake-rock-band-help-propel-them-to-half-a-million-spotify-listeners/
+Autore: The Velvet Sundown, immagine del progetto ripresa da PetaPixel. Autore individuale non indicato.
+Licenza: nessuna licenza di riuso dichiarata. Immagine promozionale sintetica.
+
+02_a_spotify_artista.png
+Origine: https://open.spotify.com/artist/2GRtyAXWUiisGYub5SGMrb
+Autore: Spotify, pagina e metriche. The Velvet Sundown, contenuti del profilo.
+Licenza: contenuto proprietario; nessuna licenza aperta dichiarata.
+Nota: 89.811 ascoltatori mensili nella pagina acquisita il 1 dicembre 2026. La resa grafica può variare con il caricamento delle risorse di Spotify.
+
+04_a_playlist_vietnam_war_music.png
+Origine: https://theprogressivesubway.com/2025/07/13/the-machine-starts-progressive-music-ai-slop-and-the-fight-for-artistic-expression/
+Autore: Christopher, The Progressive Subway.
+Licenza: nessuna licenza aperta dichiarata.
+Nota: l'articolo del 13 luglio 2025 documenta 629.311 salvataggi e 26 brani del progetto nella playlist Vietnam War Music.
+
+04_b_playlist_citate.png
+Origine: https://www.thefader.com/2025/07/07/the-velvet-sundown-ai-band-story-explained
+Autore: David Renshaw, The FADER.
+Licenza: tutti i diritti riservati; nessuna licenza aperta dichiarata.
+Nota: l'articolo del 7 luglio 2025 cita Vietnam War Music e Good Mornings - Happily Positive Music To Start The Day.
+
+05_spotify_dust_on_the_wind.png
+Origine: https://open.spotify.com/artist/2GRtyAXWUiisGYub5SGMrb
+Brano: https://open.spotify.com/track/68g7z6HNpIW23g1Bt8NhkI
+Autore: Spotify, interfaccia e metriche. The Velvet Sundown, brano.
+Licenza: contenuto proprietario; nessuna licenza aperta dichiarata.
+Nota: Dust on the Wind è primo nella sezione Popular con 5.202.554 ascolti nella pagina acquisita il 1 dicembre 2026. La resa grafica può variare con il caricamento delle risorse di Spotify.
+
+06_a_instagram_profilo.png
+Origine: https://www.instagram.com/thevelvetsundownband/embed/
+Profilo: https://www.instagram.com/thevelvetsundownband/
+Autore: The Velvet Sundown (@thevelvetsundownband), contenuto. Instagram, interfaccia.
+Licenza: nessuna licenza aperta dichiarata.
+Nota: il profilo diretto ha restituito una pagina vuota nel browser headless. Cattura della versione incorporabile ufficiale.
+
+06_b_ricerca_concerti_interviste.png
+Origine: https://routenote.com/blog/the-velvet-sundown-an-ai-generated-band-or-clever-streaming-experiment/
+Autore: Emily, RouteNote, come da firma.
+Licenza: tutti i diritti riservati; nessuna licenza aperta dichiarata.
+Nota: la ricerca diretta su Google per il nome della band, concerti e interviste
+è finita su una verifica anti-automazione. L'articolo del 3 luglio 2025 riporta
+che a quel momento non risultavano interviste o date live del progetto.
+Per il profilo Instagram di giugno si veda 06_a; la ricostruzione dell'articolo
+non rispecchia l'intero quadro dei social.
+
+07_reddit_thread_giugno_2025.png
+Origine: https://embed.reddit.com/r/isthisAI/comments/1lisax2/is_this_band_ai/
+Thread: https://www.reddit.com/r/isthisAI/comments/1lisax2/is_this_band_ai/
+Autore: u/ProfessionalSmart272, post. Reddit, interfaccia.
+Licenza: nessuna licenza aperta dichiarata.
+Nota: pubblicato il 23 giugno 2025 (timestamp del post nell'embed).
+È il thread più antico individuato; il primato assoluto non è verificabile.
+Reddit ha bloccato la pagina completa nel browser; qui è usata la scheda
+incorporabile fornita da Reddit.
+
+08_a_x_diniego_account_imitatore.png
+Origine: https://www.dexerto.com/entertainment/spotify-viral-band-responds-to-claims-theyre-entirely-ai-generated-3221453/
+Post originale riportato: https://x.com/Velvet_Sundown/status/1939343833135022545
+Autore: Dylan Horetski, Dexerto; @Velvet_Sundown, account gestito con lo pseudonimo Andrew Frelon, per il post.
+Licenza: nessuna licenza aperta dichiarata.
+Nota: il post su X restituisce HTTP 403. Dexerto ne riporta il contenuto.
+Il diniego del 29 giugno 2025 è dell'account imitatore; si veda 08_b.
+
+08_b_rolling_stone_account_imitatore.png
+Origine: https://au.rollingstone.com/music/music-news/ai-band-velvet-sundown-spokesperson-hoax-79445/
+Autore: Brian Hiatt, Rolling Stone Australia.
+Licenza: tutti i diritti riservati; nessuna licenza aperta dichiarata.
+Nota: documenta la confessione dell'impostore e il disconoscimento da parte del progetto.
+
+08_c_gigazine_profilo_x_imitatore.png
+Origine: https://www.gigazine.net/gsc_news/en/20250707-ai-musician-velvet-sundown/
+Autore: GIGAZINE, articolo; @Velvet_Sundown, account imitatore, per il profilo riprodotto.
+Licenza: nessuna licenza aperta dichiarata.
+Nota: lo screenshot d'epoca del profilo X è riprodotto nell'articolo del 7 luglio 2025.
+
+09_deezer_etichetta_fonte_secondaria.png
+Origine: https://whosung.com/artist/the-velvet-sundown/
+Album: https://www.deezer.com/en/album/774152711
+Archivio: https://web.archive.org/web/20261011231341/https://www.deezer.com/en/album/774152711
+Riscontro del 2025: https://www.techradar.com/computing/artificial-intelligence/spotifys-latest-breakout-band-the-velvet-sundown-appears-to-be-ai-generated-and-fans-arent-happy
+Autore: redazione WhoSung, rilevazione; Deezer, dicitura citata.
+Licenza: nessuna licenza aperta dichiarata.
+Nota: la pagina Deezer diretta non era raggiungibile. La copia archiviata
+dell'album non contiene la dicitura nel testo disponibile. WhoSung documenta
+l'avviso “AI-generated content” su Dust and Silence. TechRadar riporta
+la conferma di Deezer già il 30 giugno 2025.
+
+10_spotify_bio_ammissione_ai.png
+Origine: https://open.spotify.com/artist/2GRtyAXWUiisGYub5SGMrb
+Riscontro di luglio 2025: https://au.rollingstone.com/music/music-news/ai-band-the-velvet-sundown-confirm-ai-79519/
+Autore: The Velvet Sundown, testo. Spotify, interfaccia.
+Licenza: contenuto proprietario; nessuna licenza aperta dichiarata.
+Nota: cattura in sola lettura della bio attualmente pubblicata, con il
+passaggio sull'intelligenza artificiale riportato a luglio 2025 da Rolling
+Stone. Il file 11 documenta l'aggiornamento dell'epoca.
+
+11_rolling_stone_artistic_provocation.png
+Origine: https://au.rollingstone.com/music/music-news/ai-band-the-velvet-sundown-confirm-ai-79519/
+Autore: Brian Hiatt, Rolling Stone Australia.
+Licenza: tutti i diritti riservati; nessuna licenza aperta dichiarata.
+Nota: l'edizione australiana del 6 luglio 2025 cita “artistic provocation”.
+
+12_spotify_soglia_1000_stream.png
+Origine: https://artists.spotify.com/en/blog/modernizing-our-royalty-system
+Autore: Spotify for Artists.
+Licenza: tutti i diritti riservati; nessuna licenza aperta dichiarata.
+Nota: annuncio del 21 novembre 2023 sulla soglia per brano di 1.000 ascolti
+nei 12 mesi precedenti ai fini delle royalty sulle registrazioni.
+
+13_a_band_live_piccolo_locale.mp4
+Origine: https://www.pexels.com/video/live-performance-of-a-band-1892490/
+MP4: https://videos.pexels.com/video-files/1892490/1892490-hd_1920_1080_24fps.mp4
+Autore: R9 Studios.
+Licenza: Pexels License, https://www.pexels.com/license/
+Nota: clip di repertorio, 1920 × 1080, 4,56 MB.
+
+13_b_band_live_jazz_club.mp4
+Origine: https://www.pexels.com/video/man-drinking-liquor-while-watching-the-performance-of-a-live-band-9419423/
+MP4: https://videos.pexels.com/video-files/9419423/9419423-hd_2048_1080_25fps.mp4
+Autore: cottonbro studio.
+Licenza: Pexels License, https://www.pexels.com/license/
+Nota: clip di repertorio, 2048 × 1080, 18,54 MB.
+
+14_playlist_musicale_smartphone.mp4
+Origine: https://www.pexels.com/video/a-person-holding-an-iphone-with-the-music-app-open-5077483/
+MP4: https://videos.pexels.com/video-files/5077483/5077483-hd_1080_2048_25fps.mp4
+Autore: cottonbro studio.
+Licenza: Pexels License, https://www.pexels.com/license/
+Nota: clip verticale di repertorio, 1080 × 2048, 8,30 MB. La playlist
+Spotify è visibile e la mano interagisce con lo schermo; lo scorrimento
+dell'elenco non è chiaramente distinguibile.
+
+15_logo_deezer.svg
+Origine: https://commons.wikimedia.org/wiki/File:Deezer_logo%2C_2023.svg
+Autore: Deezer.
+Licenza: dominio pubblico (PD-textlogo su Wikimedia Commons). Marchio Deezer.
+
+15_logo_reddit.svg
+Origine: https://commons.wikimedia.org/wiki/File:Reddit_logo.svg
+Autore: Reddit.
+Licenza: dominio pubblico (PD-textlogo su Wikimedia Commons). Marchio Reddit.
+
+15_logo_spotify.svg
+Origine: https://commons.wikimedia.org/wiki/File:2024_Spotify_Logo.svg
+Autore: Spotify Technology S.A.
+Licenza: dominio pubblico (PD-textlogo su Wikimedia Commons). Marchio Spotify.
+
+15_logo_x.svg
+Origine: https://commons.wikimedia.org/wiki/File:X_logo_2023_original.svg
+Autore: X Corp.
+Licenza: dominio pubblico (PD-textlogo su Wikimedia Commons). Marchio X.
+
+MATERIALI MANCANTI O PARZIALI
+03 — Copertine in screenshot. I riferimenti verificati per le due uscite di
+giugno 2025 sono qui sotto. Le pagine non hanno consentito una cattura
+completa delle immagini nel browser durante la raccolta.
+Floating on Echoes, 5 giugno: https://open.spotify.com/album/13nYHa9R4ql7jOOEb9a4aX
+Dust and Silence, 20 giugno: https://open.spotify.com/album/2uwFIEB6E7KYnxRXe0zRLs
+06 — Risultati del motore di ricerca: bloccati. Incluso il riscontro di RouteNote.
+07 — La precedenza assoluta del thread Reddit resta indimostrata.
+08 — Il diniego rintracciato su X proviene dall'account imitatore.
+09 — La schermata diretta di Deezer con il badge non era disponibile.
+10 — La bio è quella visibile al momento della cattura; per il testo di
+luglio 2025 è incluso il riscontro contemporaneo di Rolling Stone.
+14 — La clip mostra una playlist e un gesto sulla schermata; lo scorrimento
+dell'elenco non è chiaramente visibile.
